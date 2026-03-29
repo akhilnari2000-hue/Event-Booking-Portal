@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Event Booking Portal</title>
+  <!-- Link to external stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Smart Event Booking Portal</h1>
+    <p>Browse, Book, Manage & Analyze Events Effortlessly</p>
+  </header>
+
+  <!-- Search + Filter -->
+  <section class="controls">
+    <input type="text" id="searchInput" placeholder="Search event name..." />
+
+    <select id="categoryFilter">
+      <option value="">All Categories</option>
+      <option>Music</option>
+      <option>Technology</option>
+      <option>Food</option>
+      <option>Business</option>
+    </select>
+
+    <label>
+      <input type="checkbox" id="availableOnly" /> Available Only
+    </label>
+
+    <select id="sortEvents">
+      <option value="">Sort Events</option>
+      <option value="price">Price (Low → High)</option>
+      <option value="date">Date (Earliest)</option>
+    </select>
+  </section>
+
+  <!-- Event Cards -->
+  <section id="eventList" class="events"></section>
+
+  <!-- Booking Form -->
+  <section class="booking-section">
+    <h2>Book Tickets</h2>
+    <form id="bookingForm">
+      <input type="text" id="userName" placeholder="Your Name" />
+      <select id="eventSelect"></select>
+      <input type="number" id="seatCount" placeholder="Number of Seats" />
+      <button type="submit">Book Now</button>
+      <p id="formError" class="error"></p>
+    </form>
+    <ul id="bookingList"></ul>
+  </section>
+
+  <!-- Dashboard -->
+  <section class="dashboard">
+    <h2>Dashboard</h2>
+    <p>Total Events: <span id="statEvents"></span></p>
+    <p>Total Bookings: <span id="statBookings"></span></p>
+    <p>Total Seats Booked: <span id="statSeats"></span></p>
+    <p>Top Event: <span id="statTopEvent"></span></p>
+    <p>Total Revenue: ₹<span id="statRevenue"></span></p>
+  </section>
+
+  <!-- Link to external JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

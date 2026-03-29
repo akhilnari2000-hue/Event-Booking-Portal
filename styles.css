@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: linear-gradient(to right, #f9f9f9, #e6f7ff);
+  color: #333;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+  background: linear-gradient(135deg, #4CAF50, #2e8b57);
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.controls {
+  margin: 20px;
+  padding: 15px;
+  background: #fff3e6;
+  border-radius: 8px;
+  box-shadow: 0 0 8px #ccc;
+}
+
+.controls input,
+.controls select {
+  margin-right: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.events {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.event-card {
+  background: #ffffff;
+  padding: 15px;
+  width: 260px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.event-card.sold-out {
+  background: #ffe6e6;
+  border: 1px solid red;
+}
+
+.event-card button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.event-card button:hover {
+  background: #45a049;
+}
+
+.booking-section {
+  margin-top: 25px;
+  padding: 15px;
+  background: #e6ffe6;
+  border-radius: 8px;
+  box-shadow: 0 0 8px #ccc;
+}
+
+.booking-section form input,
+.booking-section form select {
+  padding: 8px;
+  margin-bottom: 10px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+.dashboard {
+  margin-top: 25px;
+  padding: 15px;
+  background: #e6f0ff;
+  border-radius: 8px;
+  box-shadow: 0 0 8px #ccc;
+}
